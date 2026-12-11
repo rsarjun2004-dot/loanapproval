@@ -1,0 +1,155 @@
+{
+  "model_name": "Logistic Regression",
+  "cv_scores": {
+    "Logistic Regression": 0.7876100794240328,
+    "Random Forest": 0.7553600453600453,
+    "Gradient Boosting": 0.7455298144135354,
+    "Hist Gradient Boosting": 0.733031377449982,
+    "Stacking Ensemble": 0.781600306111934
+  },
+  "metrics": {
+    "roc_auc": 0.7424852388620503,
+    "pr_auc": 0.7446918792255712,
+    "accuracy": 0.47,
+    "precision": 1.0,
+    "recall": 0.018518518518518517,
+    "f1": 0.03636363636363636,
+    "brier": 0.2050310400186932,
+    "cost_at_threshold": 0.53,
+    "cost_at_0.5": 1.08
+  },
+  "threshold": 0.94,
+  "cost_fp": 5.0,
+  "cost_fn": 1.0,
+  "importance": {
+    "credit_score": 0.10020576131687228,
+    "loan_amount": 0.08355698693862934,
+    "existing_debt": 0.034827339416711275,
+    "annual_income": 0.029459652889604414,
+    "employment_years": 0.015628913938092535,
+    "past_defaults": 0.015530506351762275,
+    "home_ownership": 0.0029253891572730726,
+    "num_credit_lines": 0.002862766147790152,
+    "education": 0.00124351404544627,
+    "loan_term_months": 0.00014313830738941214,
+    "age": -0.0004294149221687027,
+    "loan_purpose": -0.0015029522275900487
+  },
+  "fairness": [
+    {
+      "attribute": "age",
+      "group": "<30",
+      "n": 52,
+      "actual_approval": 0.5,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "age",
+      "group": "45-59",
+      "n": 113,
+      "actual_approval": 0.5486725663716814,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "age",
+      "group": "30-44",
+      "n": 98,
+      "actual_approval": 0.5306122448979592,
+      "model_approval": 0.02040816326530612
+    },
+    {
+      "attribute": "age",
+      "group": "60+",
+      "n": 37,
+      "actual_approval": 0.5945945945945946,
+      "model_approval": 0.02702702702702703
+    },
+    {
+      "attribute": "education",
+      "group": "Bachelor",
+      "n": 117,
+      "actual_approval": 0.5641025641025641,
+      "model_approval": 0.008547008547008548
+    },
+    {
+      "attribute": "education",
+      "group": "High School",
+      "n": 95,
+      "actual_approval": 0.5368421052631579,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "education",
+      "group": "Master",
+      "n": 60,
+      "actual_approval": 0.4666666666666667,
+      "model_approval": 0.03333333333333333
+    },
+    {
+      "attribute": "home_ownership",
+      "group": "Rent",
+      "n": 152,
+      "actual_approval": 0.5526315789473685,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "home_ownership",
+      "group": "Own",
+      "n": 40,
+      "actual_approval": 0.5,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "home_ownership",
+      "group": "Mortgage",
+      "n": 108,
+      "actual_approval": 0.5370370370370371,
+      "model_approval": 0.027777777777777776
+    },
+    {
+      "attribute": "loan_purpose",
+      "group": "Personal",
+      "n": 38,
+      "actual_approval": 0.5263157894736842,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "loan_purpose",
+      "group": "Home",
+      "n": 44,
+      "actual_approval": 0.5227272727272727,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "loan_purpose",
+      "group": "Medical",
+      "n": 47,
+      "actual_approval": 0.46808510638297873,
+      "model_approval": 0.02127659574468085
+    },
+    {
+      "attribute": "loan_purpose",
+      "group": "Education",
+      "n": 61,
+      "actual_approval": 0.5737704918032787,
+      "model_approval": 0.0
+    },
+    {
+      "attribute": "loan_purpose",
+      "group": "Business",
+      "n": 71,
+      "actual_approval": 0.5633802816901409,
+      "model_approval": 0.028169014084507043
+    },
+    {
+      "attribute": "loan_purpose",
+      "group": "Car",
+      "n": 39,
+      "actual_approval": 0.5641025641025641,
+      "model_approval": 0.0
+    }
+  ],
+  "n_train": 1200,
+  "n_test": 300,
+  "approval_rate": 0.54
+}
